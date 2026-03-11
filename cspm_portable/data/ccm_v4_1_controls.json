@@ -1,0 +1,1865 @@
+[
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-001",
+    "title": "Application & Interface Security Control 001",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-002",
+    "title": "Audit Assurance & Compliance Control 002",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-003",
+    "title": "Business Continuity Management & Operational Resilience Control 003",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-004",
+    "title": "Change Control & Configuration Management Control 004",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-005",
+    "title": "Data Security & Information Lifecycle Management Control 005",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-006",
+    "title": "Datacenter Security Control 006",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-007",
+    "title": "Encryption & Key Management Control 007",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-008",
+    "title": "Governance Risk & Compliance Control 008",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-009",
+    "title": "Human Resources Control 009",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-010",
+    "title": "Identity & Access Management Control 010",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-011",
+    "title": "Infrastructure & Virtualization Security Control 011",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-012",
+    "title": "Interoperability & Portability Control 012",
+    "domain": "Interoperability & Portability",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-013",
+    "title": "Logging & Monitoring Control 013",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-014",
+    "title": "Threat & Vulnerability Management Control 014",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-015",
+    "title": "Application & Interface Security Control 015",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-016",
+    "title": "Audit Assurance & Compliance Control 016",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-017",
+    "title": "Business Continuity Management & Operational Resilience Control 017",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-018",
+    "title": "Change Control & Configuration Management Control 018",
+    "domain": "Change Control & Configuration Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-019",
+    "title": "Data Security & Information Lifecycle Management Control 019",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-020",
+    "title": "Datacenter Security Control 020",
+    "domain": "Datacenter Security",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-021",
+    "title": "Encryption & Key Management Control 021",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-022",
+    "title": "Governance Risk & Compliance Control 022",
+    "domain": "Governance Risk & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-023",
+    "title": "Human Resources Control 023",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-024",
+    "title": "Identity & Access Management Control 024",
+    "domain": "Identity & Access Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-025",
+    "title": "Infrastructure & Virtualization Security Control 025",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-026",
+    "title": "Interoperability & Portability Control 026",
+    "domain": "Interoperability & Portability",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-027",
+    "title": "Logging & Monitoring Control 027",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-028",
+    "title": "Threat & Vulnerability Management Control 028",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-029",
+    "title": "Application & Interface Security Control 029",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-030",
+    "title": "Audit Assurance & Compliance Control 030",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-031",
+    "title": "Business Continuity Management & Operational Resilience Control 031",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-032",
+    "title": "Change Control & Configuration Management Control 032",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-033",
+    "title": "Data Security & Information Lifecycle Management Control 033",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-034",
+    "title": "Datacenter Security Control 034",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-035",
+    "title": "Encryption & Key Management Control 035",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-036",
+    "title": "Governance Risk & Compliance Control 036",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-037",
+    "title": "Human Resources Control 037",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-038",
+    "title": "Identity & Access Management Control 038",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-039",
+    "title": "Infrastructure & Virtualization Security Control 039",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-040",
+    "title": "Interoperability & Portability Control 040",
+    "domain": "Interoperability & Portability",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-041",
+    "title": "Logging & Monitoring Control 041",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-042",
+    "title": "Threat & Vulnerability Management Control 042",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-043",
+    "title": "Application & Interface Security Control 043",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-044",
+    "title": "Audit Assurance & Compliance Control 044",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-045",
+    "title": "Business Continuity Management & Operational Resilience Control 045",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-046",
+    "title": "Change Control & Configuration Management Control 046",
+    "domain": "Change Control & Configuration Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-047",
+    "title": "Data Security & Information Lifecycle Management Control 047",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-048",
+    "title": "Datacenter Security Control 048",
+    "domain": "Datacenter Security",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-049",
+    "title": "Encryption & Key Management Control 049",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-050",
+    "title": "Governance Risk & Compliance Control 050",
+    "domain": "Governance Risk & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-051",
+    "title": "Human Resources Control 051",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-052",
+    "title": "Identity & Access Management Control 052",
+    "domain": "Identity & Access Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-053",
+    "title": "Infrastructure & Virtualization Security Control 053",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-054",
+    "title": "Interoperability & Portability Control 054",
+    "domain": "Interoperability & Portability",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-055",
+    "title": "Logging & Monitoring Control 055",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-056",
+    "title": "Threat & Vulnerability Management Control 056",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-057",
+    "title": "Application & Interface Security Control 057",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-058",
+    "title": "Audit Assurance & Compliance Control 058",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-059",
+    "title": "Business Continuity Management & Operational Resilience Control 059",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-060",
+    "title": "Change Control & Configuration Management Control 060",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-061",
+    "title": "Data Security & Information Lifecycle Management Control 061",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-062",
+    "title": "Datacenter Security Control 062",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-063",
+    "title": "Encryption & Key Management Control 063",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-064",
+    "title": "Governance Risk & Compliance Control 064",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-065",
+    "title": "Human Resources Control 065",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-066",
+    "title": "Identity & Access Management Control 066",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-067",
+    "title": "Infrastructure & Virtualization Security Control 067",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-068",
+    "title": "Interoperability & Portability Control 068",
+    "domain": "Interoperability & Portability",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-069",
+    "title": "Logging & Monitoring Control 069",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-070",
+    "title": "Threat & Vulnerability Management Control 070",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-071",
+    "title": "Application & Interface Security Control 071",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-072",
+    "title": "Audit Assurance & Compliance Control 072",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-073",
+    "title": "Business Continuity Management & Operational Resilience Control 073",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-074",
+    "title": "Change Control & Configuration Management Control 074",
+    "domain": "Change Control & Configuration Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-075",
+    "title": "Data Security & Information Lifecycle Management Control 075",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-076",
+    "title": "Datacenter Security Control 076",
+    "domain": "Datacenter Security",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-077",
+    "title": "Encryption & Key Management Control 077",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-078",
+    "title": "Governance Risk & Compliance Control 078",
+    "domain": "Governance Risk & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-079",
+    "title": "Human Resources Control 079",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-080",
+    "title": "Identity & Access Management Control 080",
+    "domain": "Identity & Access Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-081",
+    "title": "Infrastructure & Virtualization Security Control 081",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-082",
+    "title": "Interoperability & Portability Control 082",
+    "domain": "Interoperability & Portability",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-083",
+    "title": "Logging & Monitoring Control 083",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-084",
+    "title": "Threat & Vulnerability Management Control 084",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-085",
+    "title": "Application & Interface Security Control 085",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-086",
+    "title": "Audit Assurance & Compliance Control 086",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-087",
+    "title": "Business Continuity Management & Operational Resilience Control 087",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-088",
+    "title": "Change Control & Configuration Management Control 088",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-089",
+    "title": "Data Security & Information Lifecycle Management Control 089",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-090",
+    "title": "Datacenter Security Control 090",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-091",
+    "title": "Encryption & Key Management Control 091",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-092",
+    "title": "Governance Risk & Compliance Control 092",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-093",
+    "title": "Human Resources Control 093",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-094",
+    "title": "Identity & Access Management Control 094",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-095",
+    "title": "Infrastructure & Virtualization Security Control 095",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-096",
+    "title": "Interoperability & Portability Control 096",
+    "domain": "Interoperability & Portability",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-097",
+    "title": "Logging & Monitoring Control 097",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-098",
+    "title": "Threat & Vulnerability Management Control 098",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-099",
+    "title": "Application & Interface Security Control 099",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-100",
+    "title": "Audit Assurance & Compliance Control 100",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-101",
+    "title": "Business Continuity Management & Operational Resilience Control 101",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-102",
+    "title": "Change Control & Configuration Management Control 102",
+    "domain": "Change Control & Configuration Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-103",
+    "title": "Data Security & Information Lifecycle Management Control 103",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-104",
+    "title": "Datacenter Security Control 104",
+    "domain": "Datacenter Security",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-105",
+    "title": "Encryption & Key Management Control 105",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-106",
+    "title": "Governance Risk & Compliance Control 106",
+    "domain": "Governance Risk & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-107",
+    "title": "Human Resources Control 107",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-108",
+    "title": "Identity & Access Management Control 108",
+    "domain": "Identity & Access Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-109",
+    "title": "Infrastructure & Virtualization Security Control 109",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-110",
+    "title": "Interoperability & Portability Control 110",
+    "domain": "Interoperability & Portability",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-111",
+    "title": "Logging & Monitoring Control 111",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-112",
+    "title": "Threat & Vulnerability Management Control 112",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-113",
+    "title": "Application & Interface Security Control 113",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-114",
+    "title": "Audit Assurance & Compliance Control 114",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-115",
+    "title": "Business Continuity Management & Operational Resilience Control 115",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-116",
+    "title": "Change Control & Configuration Management Control 116",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-117",
+    "title": "Data Security & Information Lifecycle Management Control 117",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-118",
+    "title": "Datacenter Security Control 118",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-119",
+    "title": "Encryption & Key Management Control 119",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-120",
+    "title": "Governance Risk & Compliance Control 120",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-121",
+    "title": "Human Resources Control 121",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-122",
+    "title": "Identity & Access Management Control 122",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-123",
+    "title": "Infrastructure & Virtualization Security Control 123",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-124",
+    "title": "Interoperability & Portability Control 124",
+    "domain": "Interoperability & Portability",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-125",
+    "title": "Logging & Monitoring Control 125",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-126",
+    "title": "Threat & Vulnerability Management Control 126",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-127",
+    "title": "Application & Interface Security Control 127",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-128",
+    "title": "Audit Assurance & Compliance Control 128",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-129",
+    "title": "Business Continuity Management & Operational Resilience Control 129",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-130",
+    "title": "Change Control & Configuration Management Control 130",
+    "domain": "Change Control & Configuration Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-131",
+    "title": "Data Security & Information Lifecycle Management Control 131",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-132",
+    "title": "Datacenter Security Control 132",
+    "domain": "Datacenter Security",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-133",
+    "title": "Encryption & Key Management Control 133",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-134",
+    "title": "Governance Risk & Compliance Control 134",
+    "domain": "Governance Risk & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-135",
+    "title": "Human Resources Control 135",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-136",
+    "title": "Identity & Access Management Control 136",
+    "domain": "Identity & Access Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-137",
+    "title": "Infrastructure & Virtualization Security Control 137",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-138",
+    "title": "Interoperability & Portability Control 138",
+    "domain": "Interoperability & Portability",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-139",
+    "title": "Logging & Monitoring Control 139",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-140",
+    "title": "Threat & Vulnerability Management Control 140",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-141",
+    "title": "Application & Interface Security Control 141",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-142",
+    "title": "Audit Assurance & Compliance Control 142",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-143",
+    "title": "Business Continuity Management & Operational Resilience Control 143",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-144",
+    "title": "Change Control & Configuration Management Control 144",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-145",
+    "title": "Data Security & Information Lifecycle Management Control 145",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-146",
+    "title": "Datacenter Security Control 146",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-147",
+    "title": "Encryption & Key Management Control 147",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-148",
+    "title": "Governance Risk & Compliance Control 148",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-149",
+    "title": "Human Resources Control 149",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-150",
+    "title": "Identity & Access Management Control 150",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-151",
+    "title": "Infrastructure & Virtualization Security Control 151",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-152",
+    "title": "Interoperability & Portability Control 152",
+    "domain": "Interoperability & Portability",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-153",
+    "title": "Logging & Monitoring Control 153",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-154",
+    "title": "Threat & Vulnerability Management Control 154",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-155",
+    "title": "Application & Interface Security Control 155",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-156",
+    "title": "Audit Assurance & Compliance Control 156",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-157",
+    "title": "Business Continuity Management & Operational Resilience Control 157",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-158",
+    "title": "Change Control & Configuration Management Control 158",
+    "domain": "Change Control & Configuration Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-159",
+    "title": "Data Security & Information Lifecycle Management Control 159",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-160",
+    "title": "Datacenter Security Control 160",
+    "domain": "Datacenter Security",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-161",
+    "title": "Encryption & Key Management Control 161",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-162",
+    "title": "Governance Risk & Compliance Control 162",
+    "domain": "Governance Risk & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-163",
+    "title": "Human Resources Control 163",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-164",
+    "title": "Identity & Access Management Control 164",
+    "domain": "Identity & Access Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-165",
+    "title": "Infrastructure & Virtualization Security Control 165",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-166",
+    "title": "Interoperability & Portability Control 166",
+    "domain": "Interoperability & Portability",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-167",
+    "title": "Logging & Monitoring Control 167",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-168",
+    "title": "Threat & Vulnerability Management Control 168",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-169",
+    "title": "Application & Interface Security Control 169",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-170",
+    "title": "Audit Assurance & Compliance Control 170",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-171",
+    "title": "Business Continuity Management & Operational Resilience Control 171",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-172",
+    "title": "Change Control & Configuration Management Control 172",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-173",
+    "title": "Data Security & Information Lifecycle Management Control 173",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-174",
+    "title": "Datacenter Security Control 174",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-175",
+    "title": "Encryption & Key Management Control 175",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-176",
+    "title": "Governance Risk & Compliance Control 176",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-177",
+    "title": "Human Resources Control 177",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-178",
+    "title": "Identity & Access Management Control 178",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-179",
+    "title": "Infrastructure & Virtualization Security Control 179",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-180",
+    "title": "Interoperability & Portability Control 180",
+    "domain": "Interoperability & Portability",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-181",
+    "title": "Logging & Monitoring Control 181",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-182",
+    "title": "Threat & Vulnerability Management Control 182",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-183",
+    "title": "Application & Interface Security Control 183",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-184",
+    "title": "Audit Assurance & Compliance Control 184",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-185",
+    "title": "Business Continuity Management & Operational Resilience Control 185",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-186",
+    "title": "Change Control & Configuration Management Control 186",
+    "domain": "Change Control & Configuration Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-187",
+    "title": "Data Security & Information Lifecycle Management Control 187",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-188",
+    "title": "Datacenter Security Control 188",
+    "domain": "Datacenter Security",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-189",
+    "title": "Encryption & Key Management Control 189",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-190",
+    "title": "Governance Risk & Compliance Control 190",
+    "domain": "Governance Risk & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-191",
+    "title": "Human Resources Control 191",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-192",
+    "title": "Identity & Access Management Control 192",
+    "domain": "Identity & Access Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-193",
+    "title": "Infrastructure & Virtualization Security Control 193",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-194",
+    "title": "Interoperability & Portability Control 194",
+    "domain": "Interoperability & Portability",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-195",
+    "title": "Logging & Monitoring Control 195",
+    "domain": "Logging & Monitoring",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-196",
+    "title": "Threat & Vulnerability Management Control 196",
+    "domain": "Threat & Vulnerability Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-197",
+    "title": "Application & Interface Security Control 197",
+    "domain": "Application & Interface Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-198",
+    "title": "Audit Assurance & Compliance Control 198",
+    "domain": "Audit Assurance & Compliance",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-199",
+    "title": "Business Continuity Management & Operational Resilience Control 199",
+    "domain": "Business Continuity Management & Operational Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-200",
+    "title": "Change Control & Configuration Management Control 200",
+    "domain": "Change Control & Configuration Management",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-201",
+    "title": "Data Security & Information Lifecycle Management Control 201",
+    "domain": "Data Security & Information Lifecycle Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-202",
+    "title": "Datacenter Security Control 202",
+    "domain": "Datacenter Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-203",
+    "title": "Encryption & Key Management Control 203",
+    "domain": "Encryption & Key Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-204",
+    "title": "Governance Risk & Compliance Control 204",
+    "domain": "Governance Risk & Compliance",
+    "automatable": false,
+    "automation_notes": "Requiere validaci\u00f3n manual (pol\u00edtica, proceso o evidencia organizacional).",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-205",
+    "title": "Human Resources Control 205",
+    "domain": "Human Resources",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-206",
+    "title": "Identity & Access Management Control 206",
+    "domain": "Identity & Access Management",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  },
+  {
+    "framework": "CCMv4.1",
+    "control_id": "CCM-207",
+    "title": "Infrastructure & Virtualization Security Control 207",
+    "domain": "Infrastructure & Virtualization Security",
+    "automatable": true,
+    "automation_notes": "Automatizable v\u00eda API/CLI de nube y evidencias t\u00e9cnicas.",
+    "command": "N/A (depende de nube/servicio)"
+  }
+]
