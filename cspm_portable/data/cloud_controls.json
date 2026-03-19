@@ -1,30 +1,30 @@
 [
   {
     "framework": "AWS Security Reference Architecture",
-    "control_id": "SRA-IAM-01",
-    "title": "Root account MFA enabled",
-    "domain": "Identity",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "aws iam get-account-summary --query SummaryMap.AccountMFAEnabled"
-  },
-  {
-    "framework": "AWS Security Reference Architecture",
-    "control_id": "SRA-LOG-01",
-    "title": "CloudTrail multi-region enabled",
-    "domain": "Logging",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "aws cloudtrail describe-trails --include-shadow-trails"
-  },
-  {
-    "framework": "AWS Security Reference Architecture",
     "control_id": "SRA-CONFIG-01",
     "title": "AWS Config recorder enabled",
     "domain": "Posture",
     "automatable": true,
     "automation_notes": "Automatizable por CLI/API",
     "command": "aws configservice describe-configuration-recorders"
+  },
+  {
+    "framework": "AWS Security Reference Architecture",
+    "control_id": "SRA-EKS-01",
+    "title": "EKS audit logs enabled",
+    "domain": "Containers",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "aws eks describe-cluster --name <cluster>"
+  },
+  {
+    "framework": "AWS Security Reference Architecture",
+    "control_id": "SRA-IAM-01",
+    "title": "Root account MFA enabled",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "aws iam get-account-summary --query SummaryMap.AccountMFAEnabled"
   },
   {
     "framework": "AWS Security Reference Architecture",
@@ -37,21 +37,12 @@
   },
   {
     "framework": "AWS Security Reference Architecture",
-    "control_id": "SRA-S3-01",
-    "title": "S3 public access block at account level",
-    "domain": "Data",
+    "control_id": "SRA-LOG-01",
+    "title": "CloudTrail multi-region enabled",
+    "domain": "Logging",
     "automatable": true,
     "automation_notes": "Automatizable por CLI/API",
-    "command": "aws s3control get-public-access-block --account-id <account>"
-  },
-  {
-    "framework": "AWS Security Reference Architecture",
-    "control_id": "SRA-ORG-01",
-    "title": "SCP guardrails configured",
-    "domain": "Governance",
-    "automatable": false,
-    "automation_notes": "Control principalmente procedimental",
-    "command": "aws organizations list-policies --filter SERVICE_CONTROL_POLICY"
+    "command": "aws cloudtrail describe-trails --include-shadow-trails"
   },
   {
     "framework": "AWS Security Reference Architecture",
@@ -64,12 +55,57 @@
   },
   {
     "framework": "AWS Security Reference Architecture",
-    "control_id": "SRA-EKS-01",
-    "title": "EKS audit logs enabled",
-    "domain": "Containers",
+    "control_id": "SRA-ORG-01",
+    "title": "SCP guardrails configured",
+    "domain": "Governance",
+    "automatable": false,
+    "automation_notes": "Control principalmente procedimental",
+    "command": "aws organizations list-policies --filter SERVICE_CONTROL_POLICY"
+  },
+  {
+    "framework": "AWS Security Reference Architecture",
+    "control_id": "SRA-S3-01",
+    "title": "S3 public access block at account level",
+    "domain": "Data",
     "automatable": true,
     "automation_notes": "Automatizable por CLI/API",
-    "command": "aws eks describe-cluster --name <cluster>"
+    "command": "aws s3control get-public-access-block --account-id <account>"
+  },
+  {
+    "framework": "Azure Security Benchmark",
+    "control_id": "AZ-AM-01",
+    "title": "Managed identities usage",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "az identity list -g <rg>"
+  },
+  {
+    "framework": "Azure Security Benchmark",
+    "control_id": "AZ-BR-01",
+    "title": "Backup policy configured",
+    "domain": "Resilience",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "az backup policy list -g <rg> -v <vault>"
+  },
+  {
+    "framework": "Azure Security Benchmark",
+    "control_id": "AZ-DP-01",
+    "title": "Storage account secure transfer required",
+    "domain": "Data",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "az storage account show -n <name> -g <rg>"
+  },
+  {
+    "framework": "Azure Security Benchmark",
+    "control_id": "AZ-GV-01",
+    "title": "Policy initiative assigned",
+    "domain": "Governance",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "az policy assignment list"
   },
   {
     "framework": "Azure Security Benchmark",
@@ -100,15 +136,6 @@
   },
   {
     "framework": "Azure Security Benchmark",
-    "control_id": "AZ-DP-01",
-    "title": "Storage account secure transfer required",
-    "domain": "Data",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "az storage account show -n <name> -g <rg>"
-  },
-  {
-    "framework": "Azure Security Benchmark",
     "control_id": "AZ-PV-01",
     "title": "Defender for Cloud plans enabled",
     "domain": "Posture",
@@ -117,76 +144,13 @@
     "command": "az security pricing list"
   },
   {
-    "framework": "Azure Security Benchmark",
-    "control_id": "AZ-GV-01",
-    "title": "Policy initiative assigned",
-    "domain": "Governance",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "az policy assignment list"
-  },
-  {
-    "framework": "Azure Security Benchmark",
-    "control_id": "AZ-AM-01",
-    "title": "Managed identities usage",
-    "domain": "Identity",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "az identity list -g <rg>"
-  },
-  {
-    "framework": "Azure Security Benchmark",
-    "control_id": "AZ-BR-01",
-    "title": "Backup policy configured",
+    "framework": "GCP Security Foundations",
+    "control_id": "GCP-BCP-01",
+    "title": "DR documentation current",
     "domain": "Resilience",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "az backup policy list -g <rg> -v <vault>"
-  },
-  {
-    "framework": "GCP Security Foundations",
-    "control_id": "GCP-IAM-01",
-    "title": "No primitive roles at project level",
-    "domain": "Identity",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "gcloud projects get-iam-policy <project-id>"
-  },
-  {
-    "framework": "GCP Security Foundations",
-    "control_id": "GCP-LOG-01",
-    "title": "Audit logs for all services",
-    "domain": "Logging",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "gcloud logging sinks list"
-  },
-  {
-    "framework": "GCP Security Foundations",
-    "control_id": "GCP-ORG-01",
-    "title": "Org policy constraints enforced",
-    "domain": "Governance",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "gcloud resource-manager org-policies list --organization=<org-id>"
-  },
-  {
-    "framework": "GCP Security Foundations",
-    "control_id": "GCP-NET-01",
-    "title": "No 0.0.0.0/0 admin ports",
-    "domain": "Network",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "gcloud compute firewall-rules list"
-  },
-  {
-    "framework": "GCP Security Foundations",
-    "control_id": "GCP-KMS-01",
-    "title": "CMEK in use for sensitive services",
-    "domain": "Encryption",
-    "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "gcloud kms keys list --location=global --keyring=<kr>"
+    "automatable": false,
+    "automation_notes": "Control principalmente procedimental",
+    "command": "N/A - revisión documental"
   },
   {
     "framework": "GCP Security Foundations",
@@ -208,21 +172,57 @@
   },
   {
     "framework": "GCP Security Foundations",
-    "control_id": "GCP-BCP-01",
-    "title": "DR documentation current",
-    "domain": "Resilience",
-    "automatable": false,
-    "automation_notes": "Control principalmente procedimental",
-    "command": "N/A - revisi\u00f3n documental"
-  },
-  {
-    "framework": "OCI Security Zones",
-    "control_id": "OCI-IAM-01",
-    "title": "No local users without MFA",
+    "control_id": "GCP-IAM-01",
+    "title": "No primitive roles at project level",
     "domain": "Identity",
     "automatable": true,
     "automation_notes": "Automatizable por CLI/API",
-    "command": "oci iam user list"
+    "command": "gcloud projects get-iam-policy <project-id>"
+  },
+  {
+    "framework": "GCP Security Foundations",
+    "control_id": "GCP-KMS-01",
+    "title": "CMEK in use for sensitive services",
+    "domain": "Encryption",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "gcloud kms keys list --location=global --keyring=<kr>"
+  },
+  {
+    "framework": "GCP Security Foundations",
+    "control_id": "GCP-LOG-01",
+    "title": "Audit logs for all services",
+    "domain": "Logging",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "gcloud logging sinks list"
+  },
+  {
+    "framework": "GCP Security Foundations",
+    "control_id": "GCP-NET-01",
+    "title": "No 0.0.0.0/0 admin ports",
+    "domain": "Network",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "gcloud compute firewall-rules list"
+  },
+  {
+    "framework": "GCP Security Foundations",
+    "control_id": "GCP-ORG-01",
+    "title": "Org policy constraints enforced",
+    "domain": "Governance",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "gcloud resource-manager org-policies list --organization=<org-id>"
+  },
+  {
+    "framework": "OCI Security Zones",
+    "control_id": "OCI-BCP-01",
+    "title": "Incident response runbook reviewed",
+    "domain": "Resilience",
+    "automatable": false,
+    "automation_notes": "Control principalmente procedimental",
+    "command": "N/A - revisión organizacional"
   },
   {
     "framework": "OCI Security Zones",
@@ -235,21 +235,21 @@
   },
   {
     "framework": "OCI Security Zones",
-    "control_id": "OCI-NET-01",
-    "title": "Security lists restricted",
-    "domain": "Network",
+    "control_id": "OCI-GV-01",
+    "title": "Security zone recipes applied",
+    "domain": "Governance",
     "automatable": true,
     "automation_notes": "Automatizable por CLI/API",
-    "command": "oci network security-list list --compartment-id <ocid>"
+    "command": "oci cloud-guard detector-recipe list --compartment-id <ocid>"
   },
   {
     "framework": "OCI Security Zones",
-    "control_id": "OCI-LOG-01",
-    "title": "Audit retention configured",
-    "domain": "Logging",
+    "control_id": "OCI-IAM-01",
+    "title": "No local users without MFA",
+    "domain": "Identity",
     "automatable": true,
     "automation_notes": "Automatizable por CLI/API",
-    "command": "oci audit event list --compartment-id <ocid> --start-time <ts>"
+    "command": "oci iam user list"
   },
   {
     "framework": "OCI Security Zones",
@@ -262,6 +262,24 @@
   },
   {
     "framework": "OCI Security Zones",
+    "control_id": "OCI-LOG-01",
+    "title": "Audit retention configured",
+    "domain": "Logging",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "oci audit event list --compartment-id <ocid> --start-time <ts>"
+  },
+  {
+    "framework": "OCI Security Zones",
+    "control_id": "OCI-NET-01",
+    "title": "Security lists restricted",
+    "domain": "Network",
+    "automatable": true,
+    "automation_notes": "Automatizable por CLI/API",
+    "command": "oci network security-list list --compartment-id <ocid>"
+  },
+  {
+    "framework": "OCI Security Zones",
     "control_id": "OCI-ST-01",
     "title": "Object storage public access blocked",
     "domain": "Data",
@@ -270,21 +288,183 @@
     "command": "oci os bucket get --name <bucket> --namespace-name <ns>"
   },
   {
-    "framework": "OCI Security Zones",
-    "control_id": "OCI-GV-01",
-    "title": "Security zone recipes applied",
-    "domain": "Governance",
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-AWS-01",
+    "title": "AWS Access Analyzer enabled for internet/shared resource exposure",
+    "domain": "Posture",
     "automatable": true,
-    "automation_notes": "Automatizable por CLI/API",
-    "command": "oci cloud-guard detector-recipe list --compartment-id <ocid>"
+    "automation_notes": "Inspirado en checks de exposición y IAM de Prowler",
+    "command": "aws accessanalyzer list-analyzers"
   },
   {
-    "framework": "OCI Security Zones",
-    "control_id": "OCI-BCP-01",
-    "title": "Incident response runbook reviewed",
-    "domain": "Resilience",
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-AWS-02",
+    "title": "Credential report reviewed for stale keys and password hygiene",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Inspirado en checks IAM hygiene de Prowler",
+    "command": "aws iam generate-credential-report && aws iam get-credential-report"
+  },
+  {
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-AZ-01",
+    "title": "Azure Activity Log alerts cover admin and policy changes",
+    "domain": "Logging",
+    "automatable": true,
+    "automation_notes": "Inspirado en postura de monitoreo continuo multi-cloud",
+    "command": "az monitor activity-log alert list"
+  },
+  {
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-AZ-02",
+    "title": "Privileged role assignments are periodically reviewed",
+    "domain": "Identity",
     "automatable": false,
-    "automation_notes": "Control principalmente procedimental",
-    "command": "N/A - revisi\u00f3n organizacional"
+    "automation_notes": "Requiere revisión combinada técnica y procedimental",
+    "command": "az role assignment list --all"
+  },
+  {
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-GCP-01",
+    "title": "Sensitive projects protected by VPC Service Controls or equivalent boundaries",
+    "domain": "Data",
+    "automatable": false,
+    "automation_notes": "Validación parcial por CLI, requiere diseño organizacional",
+    "command": "gcloud access-context-manager perimeters list --policy=<policy-id>"
+  },
+  {
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-GCP-02",
+    "title": "OS Login with MFA enforced for compute administration",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Inspirado en checks recientes multi-cloud",
+    "command": "gcloud compute project-info describe"
+  },
+  {
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-OCI-01",
+    "title": "OCI log groups centralize audit and service telemetry",
+    "domain": "Logging",
+    "automatable": true,
+    "automation_notes": "Extensión propia para tenancy observability",
+    "command": "oci logging log-group list --compartment-id <ocid>"
+  },
+  {
+    "framework": "Portable Provider Baseline",
+    "control_id": "PPB-OCI-02",
+    "title": "Compartments use restrictive IAM policies and least privilege defaults",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Extensión propia para cobertura IAM en OCI",
+    "command": "oci iam policy list --compartment-id <ocid>"
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-M365-01",
+    "title": "MFA enforced for privileged Microsoft 365 / Entra roles",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Inspirado en cobertura SaaS/SSPM de ElectricEye",
+    "command": "az rest --method get --url https://graph.microsoft.com/v1.0/policies/authenticationMethodsPolicy"
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-M365-02",
+    "title": "Guest access and external collaboration restricted",
+    "domain": "Data",
+    "automatable": true,
+    "automation_notes": "Inspirado en SSPM para sharing y colaboración externa",
+    "command": "az rest --method get --url https://graph.microsoft.com/v1.0/policies/authorizationPolicy"
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-M365-03",
+    "title": "Unified audit and security alerting available for tenant operations",
+    "domain": "Logging",
+    "automatable": true,
+    "automation_notes": "Visibilidad de auditoría estilo SSPM",
+    "command": "az rest --method get --url https://graph.microsoft.com/v1.0/security/alerts_v2"
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SF-01",
+    "title": "Salesforce admins use MFA and secure session settings",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Inspirado en SSPM para hardening de sesiones y MFA",
+    "command": "sfdx force:data:soql:query -u <org> -q \"SELECT Id FROM TwoFactorMethodsInfo\""
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SF-02",
+    "title": "Salesforce connected apps reviewed for risky scopes",
+    "domain": "Integrations",
+    "automatable": true,
+    "automation_notes": "SSPM para aplicaciones conectadas e integraciones",
+    "command": "sfdx force:data:soql:query -u <org> -q \"SELECT Id, Name, OptionsAllowAdminApprovedUsersOnly FROM ConnectedApplication\""
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SF-03",
+    "title": "Salesforce event monitoring available for security operations",
+    "domain": "Logging",
+    "automatable": true,
+    "automation_notes": "Visibilidad operacional para uso forense y monitoreo",
+    "command": "sfdx force:data:soql:query -u <org> -q \"SELECT Id, EventType FROM EventLogFile\""
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SN-01",
+    "title": "ServiceNow admin role assignments are tightly governed",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Inspirado en revisión de roles privilegiados en SaaS",
+    "command": "curl -s -u <user>:<token> https://<instance>.service-now.com/api/now/table/sys_user_has_role?sysparm_query=role.name=admin"
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SN-02",
+    "title": "ServiceNow SSO/MFA properties are enabled and standardized",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Verificación de propiedades de autenticación en la instancia",
+    "command": "curl -s -u <user>:<token> https://<instance>.service-now.com/api/now/table/sys_properties?sysparm_query=name=glide.authenticate.multisso.enabled"
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SN-03",
+    "title": "Application logs retained for incident review in ServiceNow",
+    "domain": "Logging",
+    "automatable": true,
+    "automation_notes": "Cobertura SSPM para trazabilidad operativa",
+    "command": "curl -s -u <user>:<token> https://<instance>.service-now.com/api/now/table/syslog_application"
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SNOW-01",
+    "title": "Snowflake privileged users enforce MFA",
+    "domain": "Identity",
+    "automatable": true,
+    "automation_notes": "Cobertura SSPM sobre autenticación fuerte en data SaaS",
+    "command": "snowsql -a <account> -q \"SHOW USERS\""
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SNOW-02",
+    "title": "Snowflake network policies restrict trusted source access",
+    "domain": "Network",
+    "automatable": true,
+    "automation_notes": "Verificación técnica de políticas de red en Snowflake",
+    "command": "snowsql -a <account> -q \"SHOW NETWORK POLICIES\""
+  },
+  {
+    "framework": "Portable SaaS Baseline",
+    "control_id": "SaaS-SNOW-03",
+    "title": "Snowflake shares are reviewed for external exposure",
+    "domain": "Data",
+    "automatable": true,
+    "automation_notes": "SSPM para governance de data sharing",
+    "command": "snowsql -a <account> -q \"SHOW SHARES\""
   }
 ]
