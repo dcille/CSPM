@@ -16,7 +16,7 @@ class SQLiteStore:
         self.conn = sqlite3.connect(self.db_file)
         self.conn.row_factory = sqlite3.Row
         self._init_schema()
-        self._seed_controls_if_empty()
+        self._sync_controls_catalog()
 
     def _init_schema(self) -> None:
         self.conn.executescript(
@@ -68,15 +68,18 @@ class SQLiteStore:
         )
         self.conn.commit()
 
-    def _seed_controls_if_empty(self) -> None:
-        count = self.conn.execute("SELECT COUNT(*) as c FROM controls").fetchone()["c"]
-        if count:
-            return
+    def _sync_controls_catalog(self) -> None:
         rows = all_controls()
         self.conn.executemany(
             """
             INSERT INTO controls(framework, control_id, title, domain, automatable, automation_notes, command)
             VALUES(?,?,?,?,?,?,?)
+            ON CONFLICT(framework, control_id) DO UPDATE SET
+                title=excluded.title,
+                domain=excluded.domain,
+                automatable=excluded.automatable,
+                automation_notes=excluded.automation_notes,
+                command=excluded.command
             """,
             [
                 (

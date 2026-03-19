@@ -10,9 +10,9 @@ import plotly.express as px
 import streamlit as st
 
 from cspm_portable.demo import demo_accounts_payload, demo_client_payload
-from cspm_portable.engines.providers import ENGINES
+from cspm_portable.engines.providers import ENGINES, PROVIDER_PROFILES, provider_options
 from cspm_portable.kill_chain import simulate_kill_chain
-from cspm_portable.models import CloudAccount
+from cspm_portable.models import CloudAccount, Finding
 from cspm_portable.reports.generator import executive_report, technical_report
 from cspm_portable.storage import SQLiteStore
 
@@ -31,12 +31,20 @@ def to_account(row):
     )
 
 
+def provider_label(provider_key: str) -> str:
+    profile = PROVIDER_PROFILES.get(provider_key)
+    if not profile:
+        return provider_key
+    badge = "☁️" if profile.provider_type == "cloud" else "🔐"
+    return f"{badge} {profile.label}"
+
+
 clients = store.list_clients()
 if "active_client_id" not in st.session_state:
     st.session_state.active_client_id = clients[0]["id"] if clients else None
 
 st.title("🌐 CSPM Web Portal")
-st.caption("Portal web portable con base de datos SQLite local para Linux/Windows/contenedores.")
+st.caption("CSPM/SSPM portable con SQLite local, cobertura multi-cloud inspirada en Prowler y SaaS baselines inspirados en ElectricEye.")
 
 with st.sidebar:
     st.header("Clientes")
@@ -84,37 +92,57 @@ if not st.session_state.active_client_id:
 client = next(c for c in store.list_clients() if c["id"] == st.session_state.active_client_id)
 accounts_rows = store.list_accounts(client["id"])
 findings = store.list_findings(client["id"])
+accounts = [to_account(r) for r in accounts_rows]
+provider_counter = Counter(acc.cloud for acc in accounts)
+provider_type_counter = Counter(PROVIDER_PROFILES.get(acc.cloud).provider_type for acc in accounts if acc.cloud in PROVIDER_PROFILES)
 
 st.subheader(f"Cliente: {client['name']} {'(DEMO)' if client['demo_mode'] else ''}")
 st.caption(f"Auditores: {', '.join(json.loads(client['auditors_json'])) or 'N/D'}")
 
-c1, c2, c3 = st.columns(3)
-c1.metric("Cuentas", len(accounts_rows))
+c1, c2, c3, c4 = st.columns(4)
+c1.metric("Plataformas", len(accounts_rows))
 c2.metric("Hallazgos", len(findings))
-c3.metric("Controles CCMv4.1 cargados", len(store.list_controls('CCMv4.1')))
+c3.metric("Cloud", provider_type_counter.get("cloud", 0))
+c4.metric("SaaS", provider_type_counter.get("saas", 0))
 
-st.markdown("## Inventario de cuentas")
+if provider_counter:
+    coverage_df = pd.DataFrame(
+        [
+            {
+                "provider": provider_label(key),
+                "type": PROVIDER_PROFILES[key].provider_type,
+                "count": count,
+                "framework": PROVIDER_PROFILES[key].framework,
+            }
+            for key, count in sorted(provider_counter.items())
+            if key in PROVIDER_PROFILES
+        ]
+    )
+    st.plotly_chart(px.bar(coverage_df, x="provider", y="count", color="type", title="Cobertura inventariada por proveedor"), use_container_width=True)
+
+st.markdown("## Inventario de cuentas y tenants")
 if accounts_rows:
     inv_df = pd.DataFrame([dict(r) for r in accounts_rows])
     inv_df["enabled"] = inv_df["enabled"].map({1: "yes", 0: "no"})
-    st.dataframe(inv_df[["id", "cloud", "name", "account_ref", "enabled"]], use_container_width=True)
-    cc = inv_df.groupby("cloud").size().reset_index(name="count")
-    st.plotly_chart(px.bar(cc, x="cloud", y="count", title="Dashboard general por nube"), use_container_width=True)
+    inv_df["provider"] = inv_df["cloud"].map(provider_label)
+    inv_df["type"] = inv_df["cloud"].map(lambda p: PROVIDER_PROFILES.get(p).provider_type if p in PROVIDER_PROFILES else "unknown")
+    st.dataframe(inv_df[["id", "provider", "type", "name", "account_ref", "enabled"]], use_container_width=True)
 else:
-    st.warning("No hay cuentas")
+    st.warning("No hay cuentas ni tenants cargados.")
 
-with st.expander("Gestionar cuentas (integrar/modificar/desactivar/eliminar)"):
+with st.expander("Gestionar plataformas (integrar/modificar/desactivar/eliminar)"):
     a1, a2, a3, a4 = st.columns(4)
-    cloud = a1.selectbox("Nube", ["aws", "azure", "gcp", "oci"])
+    provider = a1.selectbox("Proveedor", provider_options(), format_func=provider_label)
     name = a2.text_input("Nombre")
-    ref = a3.text_input("Ref")
+    ref = a3.text_input("Cuenta/Tenant/Instancia")
     if a4.button("Integrar") and name and ref:
-        store.upsert_account({"id": str(uuid.uuid4()), "client_id": client["id"], "cloud": cloud, "name": name, "account_ref": ref, "enabled": True})
+        store.upsert_account({"id": str(uuid.uuid4()), "client_id": client["id"], "cloud": provider, "name": name, "account_ref": ref, "enabled": True})
         st.rerun()
 
+    st.caption("☁️ cloud = AWS/Azure/GCP/OCI | 🔐 saas = Microsoft 365, ServiceNow, Salesforce y Snowflake.")
     for row in accounts_rows:
         r1, r2, r3, r4, r5 = st.columns([2, 2, 2, 1, 1])
-        r1.write(f"{row['name']} ({row['cloud']})")
+        r1.write(f"{provider_label(row['cloud'])} · {row['name']}")
         new_name = r2.text_input(f"name-{row['id']}", row["name"], label_visibility="collapsed")
         new_ref = r3.text_input(f"ref-{row['id']}", row["account_ref"], label_visibility="collapsed")
         if r4.button("Act/Des", key=f"toggle-{row['id']}"):
@@ -125,17 +153,23 @@ with st.expander("Gestionar cuentas (integrar/modificar/desactivar/eliminar)"):
             st.rerun()
         store.upsert_account({"id": row["id"], "client_id": client["id"], "cloud": row["cloud"], "name": new_name, "account_ref": new_ref, "enabled": bool(row["enabled"])})
 
-st.markdown("## Controles")
-ccm_controls = store.list_controls("CCMv4.1")
+st.markdown("## Catálogo de controles")
+all_controls = [dict(c) for c in store.list_controls()]
+framework_counter = Counter(c["framework"] for c in all_controls)
+auto_yes = sum(1 for c in all_controls if c["automatable"] == 1)
+ccm_controls = [c for c in all_controls if c["framework"] == "CCMv4.1"]
 st.write(f"CCMv4.1 cargado: **{len(ccm_controls)} controles**")
-auto_yes = sum(1 for c in ccm_controls if c["automatable"] == 1)
-st.write(f"Automatizables: **{auto_yes}** | No automatizables: **{len(ccm_controls)-auto_yes}**")
-if st.checkbox("Ver tabla CCMv4.1 (207)"):
-    st.dataframe(pd.DataFrame([dict(c) for c in ccm_controls]), use_container_width=True)
+st.write(f"Controles propios cloud/SaaS: **{len(all_controls) - len(ccm_controls)}**")
+st.write(f"Automatizables: **{auto_yes}** | No automatizables: **{len(all_controls) - auto_yes}**")
 
-cloud_controls = [dict(c) for c in store.list_controls() if c["framework"] != "CCMv4.1"]
-if st.checkbox("Ver controles de nubes con comando"):
-    st.dataframe(pd.DataFrame(cloud_controls), use_container_width=True)
+framework_df = pd.DataFrame(
+    [{"framework": framework, "controls": total} for framework, total in sorted(framework_counter.items())]
+)
+st.plotly_chart(px.bar(framework_df, x="framework", y="controls", title="Cobertura por framework"), use_container_width=True)
+
+if st.checkbox("Ver tabla completa de controles"):
+    controls_df = pd.DataFrame(all_controls)
+    st.dataframe(controls_df[["framework", "control_id", "title", "domain", "automatable", "command"]], use_container_width=True)
 
 if st.button("Ejecutar motores read-only"):
     findings_payload = []
@@ -150,17 +184,17 @@ if st.button("Ejecutar motores read-only"):
     st.rerun()
 
 findings = store.list_findings(client["id"])
-st.markdown("## MITRE ATT&CK Cloud")
+st.markdown("## MITRE ATT&CK Cloud / SaaS")
 if findings:
     rows = []
     for f in findings:
         for t in f["mitre_ttps"]:
-            rows.append({"ttp": t, "cloud": f["cloud"], "finding": f["title"]})
+            rows.append({"ttp": t, "provider": provider_label(f["cloud"]), "finding": f["title"]})
     mdf = pd.DataFrame(rows)
     st.dataframe(mdf, use_container_width=True)
-    st.plotly_chart(px.histogram(mdf, x="ttp", color="cloud"), use_container_width=True)
+    st.plotly_chart(px.histogram(mdf, x="ttp", color="provider", title="Cobertura de TTPs detectados"), use_container_width=True)
 else:
-    st.info("Sin hallazgos aún")
+    st.info("Sin hallazgos aún.")
 
 st.markdown("## Kill Chain teórica (read-only)")
 uncovered = [t for f in findings for t in f["mitre_ttps"]]
@@ -181,9 +215,21 @@ class ClientObj:
         self.accounts = accounts
         self.findings = findings
 
+
 obj = ClientObj(client["name"], [to_account(r) for r in accounts_rows], [])
-from cspm_portable.models import Finding
-obj.findings = [Finding(id=f["id"], title=f["title"], control_family=f["control_family"], severity=f["severity"], cloud=f["cloud"], account_id=f["account_id"], status=f["status"], mitre_ttps=f["mitre_ttps"]) for f in findings]
+obj.findings = [
+    Finding(
+        id=f["id"],
+        title=f["title"],
+        control_family=f["control_family"],
+        severity=f["severity"],
+        cloud=f["cloud"],
+        account_id=f["account_id"],
+        status=f["status"],
+        mitre_ttps=f["mitre_ttps"],
+    )
+    for f in findings
+]
 
 st.download_button("Descargar informe ejecutivo", executive_report(obj), file_name=f"executive-{client['id']}.md")
 st.download_button("Descargar informe técnico", technical_report(obj), file_name=f"technical-{client['id']}.md")
@@ -191,4 +237,4 @@ st.download_button("Descargar informe técnico", technical_report(obj), file_nam
 if findings:
     sev = Counter(f["severity"] for f in findings)
     sdf = pd.DataFrame([{"severity": k, "count": v} for k, v in sev.items()])
-    st.plotly_chart(px.pie(sdf, names="severity", values="count"), use_container_width=True)
+    st.plotly_chart(px.pie(sdf, names="severity", values="count", title="Distribución por severidad"), use_container_width=True)
